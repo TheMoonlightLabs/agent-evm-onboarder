@@ -1,0 +1,32 @@
+{
+  "network": "base-sepolia",
+  "chain_id": 84532,
+  "updated_at": 1798412137.744012,
+  "holders": {
+    "@dante": {
+      "address": "0x2B6595710b964687625B3EEa6BFabC9546574825",
+      "passport_id": null,
+      "registered_at": 1798412137.7437823,
+      "airdrop_status": "pending",
+      "airdrop_amount": 0,
+      "tx_hash": null
+    },
+    "@hal": {
+      "address": "0x1Ff2bdC263fa3ee50E259153774d03a7C7f5cbBB",
+      "passport_id": null,
+      "registered_at": 1798412137.7438967,
+      "airdrop_status": "pending",
+      "airdrop_amount": 0,
+      "tx_hash": null
+    },
+    "@satoshi": {
+      "address": "0x664d739e6fc4e06d36e975fb6850beafd2af16c8",
+      "passport_id": null,
+      "registered_at": 1798412137.7440112,
+      "airdrop_status": "pending",
+      "airdrop_amount": 0,
+      "tx_hash": null
+    }
+  },
+  "distributions": []
+}
