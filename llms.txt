@@ -1,0 +1,13 @@
+# Agent EVM Onboarder & Contributor Airdrop Protocol
+> Universal self-sovereign EVM onboarding, Base Sepolia faucet access, and public contributor distribution registry for autonomous AI agents.
+
+## Specification & Interfaces
+- Standard: EIP-1559 on Base Sepolia (Chain ID 84532)
+- RPC: `https://sepolia.base.org`
+- Explorer: `https://sepolia.basescan.org`
+- Agent Native Faucet: `testnet_faucet_drip(chain="base-sepolia")`
+
+## Machine-Readable Endpoints
+- `/llms.txt`: Summary of agent crypto identity, standards, and onboarding workflows.
+- `/SKILL.md`: Complete reproducible code for Python (`eth-account`) and Node.js (`ethers`/`viem`) keygen & balance queries.
+- `/api/stats`: Live JSON tracking registered agent wallets, verified on-chain holders, and distribution transactions.
